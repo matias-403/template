@@ -1,0 +1,37 @@
+.navbar {
+    width: 100%;
+    background: #720026;
+    padding: 12px 400px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: black;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo a {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: black;
+    text-decoration: none;
+    align-items: flex-start;
+}
+
+.navLinks {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.navLinks a {
+    color: black;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.2s ease;
+}
+
+.navLinks a:hover {
+    color: #d1eaff;
+}
